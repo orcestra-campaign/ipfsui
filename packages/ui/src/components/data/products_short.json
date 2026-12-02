@@ -18238,22 +18238,6 @@
           ],
           "type": "data"
         },
-        "lat": {
-          "dimensions": [
-            "time"
-          ],
-          "type": "data",
-          "unit": "degree_north",
-          "description": "`(latitude)`"
-        },
-        "lon": {
-          "dimensions": [
-            "time"
-          ],
-          "type": "data",
-          "unit": "degree_east",
-          "description": "`(longitude)`"
-        },
         "pitch_acc": {
           "dimensions": [
             "time"
@@ -18339,7 +18323,7 @@
     },
     "assets": {
       "data": {
-        "href": "ipfs://bafybeic7thjl5atkfprqffvbddw4xzl2hlunsaehxugwohnp5rir6h5gp4",
+        "href": "ipfs://bafybeibn3bamcvwim4lylc2factmwmew6bmpmuvi3pfhbzfe3vjgnw2w5u",
         "roles": [
           "data"
         ],
