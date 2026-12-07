@@ -287,12 +287,21 @@
               "roles": []
             }
           ]
+        },
+        {
+          "name": "Bernhard Mayer",
+          "emails": [
+            {
+              "value": "bernhard.mayer@physik.uni-muenchen.de",
+              "roles": []
+            }
+          ]
         }
       ]
     },
     "assets": {
       "data": {
-        "href": "ipfs://bafybeieuwgibicmq3wkewlhdpvyqan32aiepktum27dsh4gx5kehxc2jsm",
+        "href": "ipfs://bafybeibpr5ce6g2ktcdsjkgpwey7oh64oifqnf3l5ezrxevpu4tl2gf6bq",
         "roles": [
           "data"
         ],
